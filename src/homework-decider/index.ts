@@ -34,7 +34,7 @@ function calculateMemberData(homeworkHistory: HomeworkRow[]): MemberData[] {
             ...member,
             chosenCount,
             participationCount,
-            inverseChosenCount: chosenCount === 0 ? 1 : (participationCount / chosenCount),
+            inverseChosenCount: chosenCount === 0 ? participationCount : (participationCount / chosenCount),
             probability: 0
         }
     });
