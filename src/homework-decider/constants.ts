@@ -31,12 +31,17 @@ export const MEMBERS = [
     },
     {
         name: 'Cheshire',
-        color: 'rgb(19, 228, 0)',
+        color: 'rgb(148, 186, 150)',
         joinedDate: '11-08-2026'
     },
     {
         name: 'Jordan',
         color: 'rgb(0, 106, 114)',
         joinedDate: '11-15-2026'
+    },
+    {
+        name: 'Cedric',
+        color: 'rgb(253, 71, 208)',
+        joinedDate: '11-29-2026'
     }
 ] as const;
