@@ -27,14 +27,11 @@ function calculateMemberData(homeworkHistory: HomeworkRow[]): MemberData[] {
         const chosenCount = homeworkHistory.reduce(
             (acc, homework) => homework.suggester === member.name ? acc + 1 : acc, 0
         );
-        const participationCount = homeworkHistory.reduce(
-            (acc, homework) => new Date(homework.date) >= new Date(member.joinedDate) ? acc + 1 : acc, 0
-        );
         return {
             ...member,
             chosenCount,
-            participationCount,
-            inverseChosenCount: chosenCount === 0 ? participationCount : (participationCount / chosenCount),
+            participationCount: member.homeworkParticipationCount,
+            inverseChosenCount: chosenCount === 0 ?  member.homeworkParticipationCount : (member.homeworkParticipationCount / chosenCount),
             probability: 0
         }
     });
