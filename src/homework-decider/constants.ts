@@ -52,5 +52,11 @@ export const MEMBERS = [
         color: 'rgb(253, 71, 208)',
         joinedDate: '11-29-2026',
         homeworkParticipationCount: 0
+    },
+    {
+        name: 'Zuzu',
+        color: 'rgb(148, 186, 150)',
+        joinedDate: '11-29-2026',
+        homeworkParticipationCount: 3
     }
 ] as const;
